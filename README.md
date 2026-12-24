@@ -4,6 +4,10 @@ Code, derived data and every run behind the paper *Pareto Fronts for Storage Pla
 Multi-Objective Evolutionary Search over Tier, Redundancy Scheme and Rack Spread*
 (D. Chukkapalli; submitted to the Vietnam Journal of Computer Science).
 
+**Deposit.** Archived on Zenodo under the concept DOI
+[10.5281/zenodo.25614455](https://doi.org/10.5281/zenodo.25614455) (always resolves to the latest version; v1.0.0:
+[10.5281/zenodo.25614456](https://doi.org/10.5281/zenodo.25614456)). Source mirror at <https://github.com/divya0795/storage-placement-pareto-companion>.
+
 Code is MIT-licensed and data CC BY 4.0 (see `LICENSE`). Cite via `CITATION.cff`.
 
 ## Layout

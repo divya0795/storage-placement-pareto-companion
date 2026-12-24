@@ -1,6 +1,8 @@
 # Data availability
 
-The code, derived data and results are in the companion archive (`companion/`): the placement
+The code, derived data and results are in the companion archive, deposited on Zenodo
+(DOI: [10.5281/zenodo.25614455](https://doi.org/10.5281/zenodo.25614455)) with a source mirror at
+<https://github.com/divya0795/storage-placement-pareto-companion>: the placement
 model with its sourced parameters (`model/`), trace-preparation and failure-rate scripts
 (`data_prep/`), the optimisation instances (`data/instances/`), per-quarter failure counts derived
 from Backblaze Drive Stats (`data/`), every benchmark run (`results/raw/`) and budget or seeding
