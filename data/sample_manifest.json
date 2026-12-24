@@ -1,0 +1,820 @@
+{
+ "alibaba": {
+  "population": 1000,
+  "excluded_over_cap": 23,
+  "cap_bytes": 500000000.0,
+  "seed": 4002,
+  "picked": [
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_291.oracleGeneral.zst",
+    "bytes": 4530218
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_292.oracleGeneral.zst",
+    "bytes": 6897276
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_301.oracleGeneral.zst",
+    "bytes": 4783152
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_307.oracleGeneral.zst",
+    "bytes": 650966
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_330.oracleGeneral.zst",
+    "bytes": 9349936
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_350.oracleGeneral.zst",
+    "bytes": 18069556
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_365.oracleGeneral.zst",
+    "bytes": 1017237
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_393.oracleGeneral.zst",
+    "bytes": 5176781
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_406.oracleGeneral.zst",
+    "bytes": 12076771
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_464.oracleGeneral.zst",
+    "bytes": 2594512
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_514.oracleGeneral.zst",
+    "bytes": 1455968
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_530.oracleGeneral.zst",
+    "bytes": 2255615
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_533.oracleGeneral.zst",
+    "bytes": 2517121
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_581.oracleGeneral.zst",
+    "bytes": 2213501
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_685.oracleGeneral.zst",
+    "bytes": 2525774
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_775.oracleGeneral.zst",
+    "bytes": 81726
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_776.oracleGeneral.zst",
+    "bytes": 3149427
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_777.oracleGeneral.zst",
+    "bytes": 1915590
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_807.oracleGeneral.zst",
+    "bytes": 131530
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_828.oracleGeneral.zst",
+    "bytes": 146636
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_829.oracleGeneral.zst",
+    "bytes": 140829
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_843.oracleGeneral.zst",
+    "bytes": 160419
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_845.oracleGeneral.zst",
+    "bytes": 158876
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_885.oracleGeneral.zst",
+    "bytes": 111418
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_903.oracleGeneral.zst",
+    "bytes": 277873
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_906.oracleGeneral.zst",
+    "bytes": 526316
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_909.oracleGeneral.zst",
+    "bytes": 546257
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_911.oracleGeneral.zst",
+    "bytes": 66539
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_933.oracleGeneral.zst",
+    "bytes": 140230
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_944.oracleGeneral.zst",
+    "bytes": 114249
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_952.oracleGeneral.zst",
+    "bytes": 43543
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_955.oracleGeneral.zst",
+    "bytes": 55567
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_966.oracleGeneral.zst",
+    "bytes": 217573
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_978.oracleGeneral.zst",
+    "bytes": 193059
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/10K/alibabaBlock_869.oracleGeneral.zst",
+    "bytes": 18462
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_101.oracleGeneral.zst",
+    "bytes": 14882125
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_108.oracleGeneral.zst",
+    "bytes": 15382801
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_137.oracleGeneral.zst",
+    "bytes": 82726079
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_139.oracleGeneral.zst",
+    "bytes": 36742441
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_182.oracleGeneral.zst",
+    "bytes": 22660515
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_183.oracleGeneral.zst",
+    "bytes": 9355204
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_204.oracleGeneral.zst",
+    "bytes": 12951765
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_214.oracleGeneral.zst",
+    "bytes": 13177576
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_216.oracleGeneral.zst",
+    "bytes": 8509669
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_240.oracleGeneral.zst",
+    "bytes": 41121989
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_294.oracleGeneral.zst",
+    "bytes": 31483321
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_305.oracleGeneral.zst",
+    "bytes": 22201947
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_309.oracleGeneral.zst",
+    "bytes": 14453494
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_31.oracleGeneral.zst",
+    "bytes": 20530183
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_322.oracleGeneral.zst",
+    "bytes": 16196970
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_372.oracleGeneral.zst",
+    "bytes": 97293545
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_389.oracleGeneral.zst",
+    "bytes": 13091313
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_423.oracleGeneral.zst",
+    "bytes": 5810193
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_427.oracleGeneral.zst",
+    "bytes": 92077555
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_456.oracleGeneral.zst",
+    "bytes": 14252951
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_485.oracleGeneral.zst",
+    "bytes": 5330974
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_506.oracleGeneral.zst",
+    "bytes": 13034480
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_539.oracleGeneral.zst",
+    "bytes": 20991624
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_55.oracleGeneral.zst",
+    "bytes": 23874589
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_554.oracleGeneral.zst",
+    "bytes": 8645346
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_577.oracleGeneral.zst",
+    "bytes": 21873435
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_588.oracleGeneral.zst",
+    "bytes": 13024091
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_602.oracleGeneral.zst",
+    "bytes": 9408850
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_613.oracleGeneral.zst",
+    "bytes": 13226115
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_625.oracleGeneral.zst",
+    "bytes": 14430933
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_627.oracleGeneral.zst",
+    "bytes": 62518130
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_64.oracleGeneral.zst",
+    "bytes": 106387944
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_697.oracleGeneral.zst",
+    "bytes": 23023172
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_703.oracleGeneral.zst",
+    "bytes": 11017798
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_754.oracleGeneral.zst",
+    "bytes": 15662288
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_793.oracleGeneral.zst",
+    "bytes": 2008865
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_794.oracleGeneral.zst",
+    "bytes": 7674573
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_84.oracleGeneral.zst",
+    "bytes": 5329860
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_87.oracleGeneral.zst",
+    "bytes": 152184488
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_1.oracleGeneral.zst",
+    "bytes": 117507608
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_109.oracleGeneral.zst",
+    "bytes": 75419866
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_115.oracleGeneral.zst",
+    "bytes": 168992643
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_122.oracleGeneral.zst",
+    "bytes": 98047034
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_123.oracleGeneral.zst",
+    "bytes": 75103901
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_150.oracleGeneral.zst",
+    "bytes": 24467141
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_18.oracleGeneral.zst",
+    "bytes": 73977656
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_190.oracleGeneral.zst",
+    "bytes": 196050746
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_200.oracleGeneral.zst",
+    "bytes": 76156749
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_208.oracleGeneral.zst",
+    "bytes": 71748127
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_22.oracleGeneral.zst",
+    "bytes": 76823123
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_236.oracleGeneral.zst",
+    "bytes": 160351019
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_254.oracleGeneral.zst",
+    "bytes": 84104393
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_29.oracleGeneral.zst",
+    "bytes": 57665393
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_30.oracleGeneral.zst",
+    "bytes": 181602781
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_339.oracleGeneral.zst",
+    "bytes": 54177683
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_434.oracleGeneral.zst",
+    "bytes": 85197154
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_48.oracleGeneral.zst",
+    "bytes": 164534503
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_538.oracleGeneral.zst",
+    "bytes": 70162049
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_663.oracleGeneral.zst",
+    "bytes": 117893399
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_67.oracleGeneral.zst",
+    "bytes": 76793083
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_731.oracleGeneral.zst",
+    "bytes": 68605583
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_743.oracleGeneral.zst",
+    "bytes": 11959304
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_749.oracleGeneral.zst",
+    "bytes": 69911746
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_83.oracleGeneral.zst",
+    "bytes": 160534008
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_88.oracleGeneral.zst",
+    "bytes": 162469653
+   }
+  ],
+  "total_bytes": 3779116039
+ },
+ "tencent": {
+  "population": 4995,
+  "excluded_over_cap": 27,
+  "cap_bytes": 500000000.0,
+  "seed": 4002,
+  "picked": [
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_11954.oracleGeneral.zst",
+    "bytes": 11760829
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_11961.oracleGeneral.zst",
+    "bytes": 52985229
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_11982.oracleGeneral.zst",
+    "bytes": 12227201
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_12165.oracleGeneral.zst",
+    "bytes": 16469382
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_12690.oracleGeneral.zst",
+    "bytes": 12963023
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_13720.oracleGeneral.zst",
+    "bytes": 12593380
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_1487.oracleGeneral.zst",
+    "bytes": 8744740
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_15572.oracleGeneral.zst",
+    "bytes": 8786841
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_15615.oracleGeneral.zst",
+    "bytes": 5627951
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_16625.oracleGeneral.zst",
+    "bytes": 7865054
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_16927.oracleGeneral.zst",
+    "bytes": 6575050
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_17014.oracleGeneral.zst",
+    "bytes": 8898085
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_18593.oracleGeneral.zst",
+    "bytes": 2489269
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_18984.oracleGeneral.zst",
+    "bytes": 4559720
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_22645.oracleGeneral.zst",
+    "bytes": 2419099
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_23663.oracleGeneral.zst",
+    "bytes": 204499
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_24105.oracleGeneral.zst",
+    "bytes": 1444383
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_24684.oracleGeneral.zst",
+    "bytes": 761074
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_24732.oracleGeneral.zst",
+    "bytes": 689254
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_4052.oracleGeneral.zst",
+    "bytes": 14992120
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_4998.oracleGeneral.zst",
+    "bytes": 14962487
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_6962.oracleGeneral.zst",
+    "bytes": 8611753
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_9726.oracleGeneral.zst",
+    "bytes": 8792020
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/10K/tencentBlock_24572.oracleGeneral.zst",
+    "bytes": 259970
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1K/tencentBlock_25187.oracleGeneral.zst",
+    "bytes": 173495
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_10699.oracleGeneral.zst",
+    "bytes": 6670477
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_10905.oracleGeneral.zst",
+    "bytes": 48647632
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_10982.oracleGeneral.zst",
+    "bytes": 5245456
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_10995.oracleGeneral.zst",
+    "bytes": 23514293
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_11469.oracleGeneral.zst",
+    "bytes": 5022214
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_11663.oracleGeneral.zst",
+    "bytes": 6853037
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_11853.oracleGeneral.zst",
+    "bytes": 19423504
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12257.oracleGeneral.zst",
+    "bytes": 16646336
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12287.oracleGeneral.zst",
+    "bytes": 27264873
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12343.oracleGeneral.zst",
+    "bytes": 17329128
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_1252.oracleGeneral.zst",
+    "bytes": 114417886
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12543.oracleGeneral.zst",
+    "bytes": 11805130
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12708.oracleGeneral.zst",
+    "bytes": 2906173
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12734.oracleGeneral.zst",
+    "bytes": 29674992
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12820.oracleGeneral.zst",
+    "bytes": 17432831
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_12999.oracleGeneral.zst",
+    "bytes": 35689560
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_13464.oracleGeneral.zst",
+    "bytes": 16324527
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_13886.oracleGeneral.zst",
+    "bytes": 16217195
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_14566.oracleGeneral.zst",
+    "bytes": 15267217
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_14688.oracleGeneral.zst",
+    "bytes": 16956664
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_14801.oracleGeneral.zst",
+    "bytes": 8052345
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_14857.oracleGeneral.zst",
+    "bytes": 2995408
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_14949.oracleGeneral.zst",
+    "bytes": 6661910
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_15865.oracleGeneral.zst",
+    "bytes": 6317802
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16304.oracleGeneral.zst",
+    "bytes": 8295111
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16655.oracleGeneral.zst",
+    "bytes": 26154837
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16671.oracleGeneral.zst",
+    "bytes": 6193835
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16816.oracleGeneral.zst",
+    "bytes": 19315120
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_17253.oracleGeneral.zst",
+    "bytes": 17408481
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_17793.oracleGeneral.zst",
+    "bytes": 24290182
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_17810.oracleGeneral.zst",
+    "bytes": 17368200
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_17974.oracleGeneral.zst",
+    "bytes": 5743464
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_17991.oracleGeneral.zst",
+    "bytes": 23360746
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_18447.oracleGeneral.zst",
+    "bytes": 6193232
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_18803.oracleGeneral.zst",
+    "bytes": 10589579
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_20287.oracleGeneral.zst",
+    "bytes": 8296508
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_21070.oracleGeneral.zst",
+    "bytes": 4927243
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_21452.oracleGeneral.zst",
+    "bytes": 20379809
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_21488.oracleGeneral.zst",
+    "bytes": 14819917
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_2154.oracleGeneral.zst",
+    "bytes": 55376261
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_21670.oracleGeneral.zst",
+    "bytes": 19807395
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_22008.oracleGeneral.zst",
+    "bytes": 6870498
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_22035.oracleGeneral.zst",
+    "bytes": 9991756
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_22054.oracleGeneral.zst",
+    "bytes": 33268456
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_22428.oracleGeneral.zst",
+    "bytes": 45261565
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_22724.oracleGeneral.zst",
+    "bytes": 11391111
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_23109.oracleGeneral.zst",
+    "bytes": 4950822
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_23130.oracleGeneral.zst",
+    "bytes": 6362430
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_23434.oracleGeneral.zst",
+    "bytes": 7381890
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_23553.oracleGeneral.zst",
+    "bytes": 3630742
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_2363.oracleGeneral.zst",
+    "bytes": 26804800
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_24725.oracleGeneral.zst",
+    "bytes": 7290391
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_25402.oracleGeneral.zst",
+    "bytes": 55165680
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_3641.oracleGeneral.zst",
+    "bytes": 15968137
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_3980.oracleGeneral.zst",
+    "bytes": 12766408
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4262.oracleGeneral.zst",
+    "bytes": 7574727
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4373.oracleGeneral.zst",
+    "bytes": 6254060
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4437.oracleGeneral.zst",
+    "bytes": 9472079
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4965.oracleGeneral.zst",
+    "bytes": 21154346
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4980.oracleGeneral.zst",
+    "bytes": 31976827
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_5268.oracleGeneral.zst",
+    "bytes": 23027806
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_6627.oracleGeneral.zst",
+    "bytes": 64223900
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_7131.oracleGeneral.zst",
+    "bytes": 32709688
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_8380.oracleGeneral.zst",
+    "bytes": 11296722
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_8393.oracleGeneral.zst",
+    "bytes": 668693
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_8581.oracleGeneral.zst",
+    "bytes": 16537647
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_9408.oracleGeneral.zst",
+    "bytes": 7774594
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_9432.oracleGeneral.zst",
+    "bytes": 13435824
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_9790.oracleGeneral.zst",
+    "bytes": 25626136
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/tencentBlock_13435.oracleGeneral.zst",
+    "bytes": 285417094
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/tencentBlock_1662.oracleGeneral.zst",
+    "bytes": 236900722
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/tencentBlock_24190.oracleGeneral.zst",
+    "bytes": 139571008
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/tencentBlock_4377.oracleGeneral.zst",
+    "bytes": 317192914
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/tencentBlock_4607.oracleGeneral.zst",
+    "bytes": 25120376
+   },
+   {
+    "key": "cache_dataset_oracleGeneral/2020_tencentBlock/tencentBlock_7101.oracleGeneral.zst",
+    "bytes": 155069518
+   }
+  ],
+  "total_bytes": 2669821785
+ }
+}

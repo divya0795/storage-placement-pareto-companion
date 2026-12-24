@@ -1,0 +1,13 @@
+instance,algo,runs,placements,placements_using_hdd_3rep_g2,gene_share
+alibaba-K96,MOPSO,old,5973,5972,0.13594857413918188
+alibaba-K96,MOPSO,new,2467,0,0.0
+alibaba-K96,WS-GA,old,6706,4572,0.03671618699671936
+alibaba-K96,WS-GA,new,4723,0,0.0
+alibaba-K96,NSGA-II,old,9042,3830,0.00906533399690334
+alibaba-K96,NSGA-II,new,11530,0,0.0
+tencent-K96,MOPSO,old,6941,6941,0.13437815156317534
+tencent-K96,MOPSO,new,2133,0,0.0
+tencent-K96,WS-GA,old,7990,5399,0.037330517313308303
+tencent-K96,WS-GA,new,4903,0,0.0
+tencent-K96,NSGA-II,old,13762,5648,0.008412355277818147
+tencent-K96,NSGA-II,new,11717,0,0.0

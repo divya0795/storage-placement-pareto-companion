@@ -1,0 +1,2 @@
+scheme,g,nonzero_batches,repair_dist,inflate,repair_h,sim_losses,stripe_years,sim_rate,sim_lo,sim_hi,ctmc_parallel,ctmc_sequential,ratio_par,ratio_seq
+"RS(6,3)",1,20,fixed,30.0,28.583333333333332,990,1043905750.4246535,9.483614776499459e-07,6.049316648284281e-07,1.2917912904714636e-06,9.579408865150969e-07,5.71053425922608e-06,1.0101010101010102,6.021474294144539

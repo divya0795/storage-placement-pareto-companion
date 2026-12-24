@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this companion archive, please cite the manuscript referenced under preferred-citation."
+title: "Companion archive for: Pareto Fronts for Storage Placement: Multi-Objective Evolutionary Search over Tier, Redundancy Scheme and Rack Spread"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: Chukkapalli
+    given-names: Divya
+    orcid: "https://orcid.org/0009-0005-4691-3395"
+    affiliation: "Microsoft Corporation, Apex NC"
+preferred-citation:
+  type: article
+  title: "Pareto Fronts for Storage Placement: Multi-Objective Evolutionary Search over Tier, Redundancy Scheme and Rack Spread"
+  authors:
+    - family-names: Chukkapalli
+      given-names: Divya
+  year: 2026
+  journal: "Manuscript submitted to Vietnam Journal of Computer Science"

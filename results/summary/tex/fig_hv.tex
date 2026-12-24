@@ -1,0 +1,105 @@
+\definecolor{c0}{HTML}{257de0}
+\definecolor{c1}{HTML}{f47230}
+\definecolor{c2}{HTML}{00b894}
+\definecolor{c3}{HTML}{f2a600}
+\definecolor{c4}{HTML}{ee7fac}
+\definecolor{c5}{HTML}{6b7280}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 2, horizontal sep=1.0cm, vertical sep=2.3cm}, width=0.36\textwidth, height=4.6cm, xtick={1,2,3,4,5,6,7,8,9}, xticklabels={NSGA-II,NSGA-II+S,SPEA2,SPEA2+S,MOEA/D,MOEA/D+S,MOPSO,WS-GA,LS+S}, x tick label style={rotate=60, anchor=east, font=\tiny}, y tick label style={font=\scriptsize, /pgf/number format/fixed}, title style={font=\small}, ymajorgrids, grid style={gray!25}, boxplot/draw direction=y, enlarge x limits=0.08]
+\nextgroupplot[title={alibaba-K4}, ylabel={HV (\% of reference)}]
+\addplot[draw=c0!70!black, fill=c0!30, line width=0.5pt, boxplot prepared={draw position=1, median=99.9996, lower quartile=99.9993, upper quartile=100.0000, lower whisker=99.9993, upper whisker=100.0000}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c0!70!black] coordinates {(1,99.9797) (1,99.9804) (1,99.9887) (1,99.9897) (1,99.9903) (1,99.9915) (1,99.9918)};
+\addplot[draw=c0!70!black, fill=c0!85, line width=0.5pt, boxplot prepared={draw position=2, median=100.0000, lower quartile=100.0000, upper quartile=100.0000, lower whisker=100.0000, upper whisker=100.0000}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c0!70!black] coordinates {(2,99.9994) (2,99.9996) (2,100.0000)};
+\addplot[draw=c1!70!black, fill=c1!30, line width=0.5pt, boxplot prepared={draw position=3, median=100.0000, lower quartile=99.9994, upper quartile=100.0000, lower whisker=99.9989, upper whisker=100.0000}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c1!70!black] coordinates {(3,99.9793) (3,99.9877) (3,99.9894)};
+\addplot[draw=c1!70!black, fill=c1!85, line width=0.5pt, boxplot prepared={draw position=4, median=100.0000, lower quartile=100.0000, upper quartile=100.0000, lower whisker=100.0000, upper whisker=100.0000}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c1!70!black] coordinates {(4,99.9890) (4,99.9996)};
+\addplot[draw=c2!70!black, fill=c2!30, line width=0.5pt, boxplot prepared={draw position=5, median=99.9786, lower quartile=99.9592, upper quartile=99.9854, lower whisker=99.9447, upper whisker=99.9980}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(5,99.5836) (5,99.7004) (5,99.7356) (5,99.7966)};
+\addplot[draw=c2!70!black, fill=c2!85, line width=0.5pt, boxplot prepared={draw position=6, median=99.9733, lower quartile=99.9417, upper quartile=99.9868, lower whisker=99.9346, upper whisker=99.9997}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(6,99.7060) (6,99.7494) (6,99.7510) (6,99.8128) (6,99.8133) (6,99.8228)};
+\addplot[draw=c3!70!black, fill=c3!30, line width=0.5pt, boxplot prepared={draw position=7, median=99.4074, lower quartile=99.3371, upper quartile=99.5166, lower whisker=99.1499, upper whisker=99.7251}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c3!70!black] coordinates {(7,98.8453) (7,98.9187) (7,99.0305) (7,99.9275)};
+\addplot[draw=c4!70!black, fill=c4!30, line width=0.5pt, boxplot prepared={draw position=8, median=98.3993, lower quartile=95.9400, upper quartile=98.7449, lower whisker=93.0821, upper whisker=99.2482}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c4!70!black] coordinates {(8,88.1211)};
+\addplot[draw=c5!70!black, fill=c5!85, line width=0.5pt, boxplot prepared={draw position=9, median=99.9872, lower quartile=99.9744, upper quartile=99.9959, lower whisker=99.9482, upper whisker=99.9991}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c5!70!black] coordinates {(9,99.8297) (9,99.9124) (9,99.9400)};
+\addplot[black!70, dashed, line width=0.6pt, domain=0.5:9.5, samples=2] {61.6045};
+\nextgroupplot[title={alibaba-K24}]
+\addplot[draw=c0!70!black, fill=c0!30, line width=0.5pt, boxplot prepared={draw position=1, median=86.2497, lower quartile=85.6882, upper quartile=87.3624, lower whisker=84.8184, upper whisker=88.2613}] coordinates {};
+\addplot[draw=c0!70!black, fill=c0!85, line width=0.5pt, boxplot prepared={draw position=2, median=98.9438, lower quartile=98.8586, upper quartile=99.0175, lower whisker=98.6464, upper whisker=99.1518}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!30, line width=0.5pt, boxplot prepared={draw position=3, median=85.5902, lower quartile=84.0297, upper quartile=86.0235, lower whisker=81.8819, upper whisker=88.2015}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!85, line width=0.5pt, boxplot prepared={draw position=4, median=98.9764, lower quartile=98.8253, upper quartile=99.0447, lower whisker=98.5286, upper whisker=99.2587}] coordinates {};
+\addplot[draw=c2!70!black, fill=c2!30, line width=0.5pt, boxplot prepared={draw position=5, median=89.2692, lower quartile=88.7657, upper quartile=89.6291, lower whisker=87.6117, upper whisker=90.7402}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(5,83.5355) (5,87.2840) (5,92.3267)};
+\addplot[draw=c2!70!black, fill=c2!85, line width=0.5pt, boxplot prepared={draw position=6, median=99.1615, lower quartile=99.0415, upper quartile=99.3616, lower whisker=98.8726, upper whisker=99.5618}] coordinates {};
+\addplot[draw=c3!70!black, fill=c3!30, line width=0.5pt, boxplot prepared={draw position=7, median=80.6714, lower quartile=80.3592, upper quartile=80.8742, lower whisker=79.8053, upper whisker=81.5586}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c3!70!black] coordinates {(7,82.1120)};
+\addplot[draw=c4!70!black, fill=c4!30, line width=0.5pt, boxplot prepared={draw position=8, median=84.2583, lower quartile=83.8743, upper quartile=85.1100, lower whisker=82.7683, upper whisker=86.6378}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c4!70!black] coordinates {(8,87.3806)};
+\addplot[draw=c5!70!black, fill=c5!85, line width=0.5pt, boxplot prepared={draw position=9, median=98.6775, lower quartile=98.5676, upper quartile=98.8263, lower whisker=98.2362, upper whisker=99.1665}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c5!70!black] coordinates {(9,98.0984)};
+\addplot[black!70, dashed, line width=0.6pt, domain=0.5:9.5, samples=2] {95.4797};
+\nextgroupplot[title={alibaba-K96}]
+\addplot[draw=c0!70!black, fill=c0!30, line width=0.5pt, boxplot prepared={draw position=1, median=72.1648, lower quartile=71.5243, upper quartile=72.5833, lower whisker=70.0198, upper whisker=73.6874}] coordinates {};
+\addplot[draw=c0!70!black, fill=c0!85, line width=0.5pt, boxplot prepared={draw position=2, median=97.3901, lower quartile=97.2080, upper quartile=97.6887, lower whisker=96.8812, upper whisker=98.1113}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!30, line width=0.5pt, boxplot prepared={draw position=3, median=71.4495, lower quartile=70.6417, upper quartile=72.7559, lower whisker=69.3651, upper whisker=74.3514}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!85, line width=0.5pt, boxplot prepared={draw position=4, median=97.6886, lower quartile=97.3180, upper quartile=98.1276, lower whisker=96.8559, upper whisker=98.3874}] coordinates {};
+\addplot[draw=c2!70!black, fill=c2!30, line width=0.5pt, boxplot prepared={draw position=5, median=74.4027, lower quartile=73.3548, upper quartile=75.9570, lower whisker=70.4377, upper whisker=77.8857}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(5,69.4155)};
+\addplot[draw=c2!70!black, fill=c2!85, line width=0.5pt, boxplot prepared={draw position=6, median=97.5239, lower quartile=97.3581, upper quartile=97.9244, lower whisker=96.9257, upper whisker=98.4963}] coordinates {};
+\addplot[draw=c3!70!black, fill=c3!30, line width=0.5pt, boxplot prepared={draw position=7, median=70.3549, lower quartile=70.1785, upper quartile=70.6571, lower whisker=69.5292, upper whisker=71.1299}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c3!70!black] coordinates {(7,68.7985) (7,68.8047) (7,69.3089) (7,69.4359) (7,71.4416) (7,71.4602)};
+\addplot[draw=c4!70!black, fill=c4!30, line width=0.5pt, boxplot prepared={draw position=8, median=43.6473, lower quartile=42.3961, upper quartile=44.2559, lower whisker=40.1581, upper whisker=46.9876}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c4!70!black] coordinates {(8,47.7783)};
+\addplot[draw=c5!70!black, fill=c5!85, line width=0.5pt, boxplot prepared={draw position=9, median=95.9228, lower quartile=95.6842, upper quartile=96.1837, lower whisker=94.9744, upper whisker=96.8925}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c5!70!black] coordinates {(9,94.7916)};
+\addplot[black!70, dashed, line width=0.6pt, domain=0.5:9.5, samples=2] {95.3894};
+\nextgroupplot[title={tencent-K4}, ylabel={HV (\% of reference)}]
+\addplot[draw=c0!70!black, fill=c0!30, line width=0.5pt, boxplot prepared={draw position=1, median=99.9914, lower quartile=99.9199, upper quartile=99.9977, lower whisker=99.9019, upper whisker=100.0000}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c0!70!black] coordinates {(1,99.7684)};
+\addplot[draw=c0!70!black, fill=c0!85, line width=0.5pt, boxplot prepared={draw position=2, median=99.9203, lower quartile=99.9123, upper quartile=99.9914, lower whisker=99.8965, upper whisker=99.9983}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c0!70!black] coordinates {(2,99.7539) (2,99.7647) (2,99.7676)};
+\addplot[draw=c1!70!black, fill=c1!30, line width=0.5pt, boxplot prepared={draw position=3, median=99.9898, lower quartile=99.9179, upper quartile=99.9971, lower whisker=99.9080, upper whisker=100.0000}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c1!70!black] coordinates {(3,99.7664)};
+\addplot[draw=c1!70!black, fill=c1!85, line width=0.5pt, boxplot prepared={draw position=4, median=99.9072, lower quartile=99.7602, upper quartile=99.9891, lower whisker=99.7539, upper whisker=99.9999}] coordinates {};
+\addplot[draw=c2!70!black, fill=c2!30, line width=0.5pt, boxplot prepared={draw position=5, median=99.7465, lower quartile=99.7297, upper quartile=99.7490, lower whisker=99.7206, upper whisker=99.7555}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(5,99.1552) (5,99.5792) (5,99.6150) (5,99.6395) (5,99.9033)};
+\addplot[draw=c2!70!black, fill=c2!85, line width=0.5pt, boxplot prepared={draw position=6, median=99.7496, lower quartile=99.7447, upper quartile=99.7527, lower whisker=99.7329, upper whisker=99.7578}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(6,99.9089)};
+\addplot[draw=c3!70!black, fill=c3!30, line width=0.5pt, boxplot prepared={draw position=7, median=96.6442, lower quartile=96.4430, upper quartile=98.5148, lower whisker=96.0977, upper whisker=99.3170}] coordinates {};
+\addplot[draw=c4!70!black, fill=c4!30, line width=0.5pt, boxplot prepared={draw position=8, median=95.9455, lower quartile=95.0541, upper quartile=97.2072, lower whisker=93.2517, upper whisker=98.8314}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c4!70!black] coordinates {(8,91.6695)};
+\addplot[draw=c5!70!black, fill=c5!85, line width=0.5pt, boxplot prepared={draw position=9, median=99.7611, lower quartile=99.7536, upper quartile=99.9077, lower whisker=99.6976, upper whisker=99.9940}] coordinates {};
+\addplot[black!70, dashed, line width=0.6pt, domain=0.5:9.5, samples=2] {93.9555};
+\nextgroupplot[title={tencent-K24}]
+\addplot[draw=c0!70!black, fill=c0!30, line width=0.5pt, boxplot prepared={draw position=1, median=87.4737, lower quartile=86.9426, upper quartile=89.1153, lower whisker=85.1419, upper whisker=90.6999}] coordinates {};
+\addplot[draw=c0!70!black, fill=c0!85, line width=0.5pt, boxplot prepared={draw position=2, median=98.4170, lower quartile=98.2746, upper quartile=98.6030, lower whisker=97.9989, upper whisker=98.8955}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!30, line width=0.5pt, boxplot prepared={draw position=3, median=88.3920, lower quartile=87.9341, upper quartile=88.9064, lower whisker=87.2146, upper whisker=90.1747}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c1!70!black] coordinates {(3,86.4060)};
+\addplot[draw=c1!70!black, fill=c1!85, line width=0.5pt, boxplot prepared={draw position=4, median=98.7704, lower quartile=98.5763, upper quartile=98.9567, lower whisker=98.1732, upper whisker=99.3059}] coordinates {};
+\addplot[draw=c2!70!black, fill=c2!30, line width=0.5pt, boxplot prepared={draw position=5, median=92.0805, lower quartile=91.5428, upper quartile=92.7001, lower whisker=90.7737, upper whisker=93.9527}] coordinates {};
+\addplot[draw=c2!70!black, fill=c2!85, line width=0.5pt, boxplot prepared={draw position=6, median=98.7869, lower quartile=98.6751, upper quartile=98.9458, lower whisker=98.4283, upper whisker=99.1501}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(6,98.0866) (6,99.3751) (6,99.5355)};
+\addplot[draw=c3!70!black, fill=c3!30, line width=0.5pt, boxplot prepared={draw position=7, median=84.7253, lower quartile=84.3984, upper quartile=84.9647, lower whisker=83.9158, upper whisker=85.4897}] coordinates {};
+\addplot[draw=c4!70!black, fill=c4!30, line width=0.5pt, boxplot prepared={draw position=8, median=87.9989, lower quartile=87.4752, upper quartile=88.5597, lower whisker=86.6767, upper whisker=89.8658}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c4!70!black] coordinates {(8,83.8788)};
+\addplot[draw=c5!70!black, fill=c5!85, line width=0.5pt, boxplot prepared={draw position=9, median=97.2643, lower quartile=97.0354, upper quartile=97.6534, lower whisker=96.3507, upper whisker=98.2344}] coordinates {};
+\addplot[black!70, dashed, line width=0.6pt, domain=0.5:9.5, samples=2] {92.5474};
+\nextgroupplot[title={tencent-K96}]
+\addplot[draw=c0!70!black, fill=c0!30, line width=0.5pt, boxplot prepared={draw position=1, median=70.8185, lower quartile=70.1741, upper quartile=71.8969, lower whisker=68.9690, upper whisker=73.9507}] coordinates {};
+\addplot[draw=c0!70!black, fill=c0!85, line width=0.5pt, boxplot prepared={draw position=2, median=97.7917, lower quartile=97.5686, upper quartile=98.0541, lower whisker=97.0182, upper whisker=98.6765}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!30, line width=0.5pt, boxplot prepared={draw position=3, median=70.2769, lower quartile=68.9438, upper quartile=71.0038, lower whisker=67.6224, upper whisker=72.9281}] coordinates {};
+\addplot[draw=c1!70!black, fill=c1!85, line width=0.5pt, boxplot prepared={draw position=4, median=97.9106, lower quartile=97.7119, upper quartile=98.1654, lower whisker=97.1723, upper whisker=98.3999}] coordinates {};
+\addplot[draw=c2!70!black, fill=c2!30, line width=0.5pt, boxplot prepared={draw position=5, median=76.8927, lower quartile=74.4002, upper quartile=78.2056, lower whisker=69.8125, upper whisker=79.7267}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c2!70!black] coordinates {(5,68.0485)};
+\addplot[draw=c2!70!black, fill=c2!85, line width=0.5pt, boxplot prepared={draw position=6, median=97.6851, lower quartile=97.3324, upper quartile=98.0970, lower whisker=96.8020, upper whisker=98.7268}] coordinates {};
+\addplot[draw=c3!70!black, fill=c3!30, line width=0.5pt, boxplot prepared={draw position=7, median=72.8463, lower quartile=72.3496, upper quartile=73.4566, lower whisker=70.7529, upper whisker=74.1437}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c3!70!black] coordinates {(7,70.3372)};
+\addplot[draw=c4!70!black, fill=c4!30, line width=0.5pt, boxplot prepared={draw position=8, median=47.7861, lower quartile=46.2881, upper quartile=48.5532, lower whisker=44.7503, upper whisker=51.4565}] coordinates {};
+\addplot[draw=c5!70!black, fill=c5!85, line width=0.5pt, boxplot prepared={draw position=9, median=96.0826, lower quartile=95.8661, upper quartile=96.2868, lower whisker=95.3678, upper whisker=96.8434}] coordinates {};
+\addplot[only marks, mark=o, mark size=1.0pt, draw=c5!70!black] coordinates {(9,95.1472) (9,95.1904)};
+\addplot[black!70, dashed, line width=0.6pt, domain=0.5:9.5, samples=2] {95.4122};
+\end{groupplot}
+\end{tikzpicture}
